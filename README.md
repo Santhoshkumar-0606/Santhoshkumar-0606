@@ -2,7 +2,9 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=20&duration=3000&pause=800&color=BF5AF2&center=true&vCenter=true&width=900&lines=Welcome+To+My+Digital+World;Exploring+The+World+Of+Technology;Building+Creative+Solutions;Always+Learning+Something+New" />
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=1200&height=80&lines=Welcome+To+My+Digital+World;Exploring+The+World+Of+Technology;Building+Creative+Solutions;Always+Learning+Something+New" width="100%" alt="Typing Animation"/>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Santhoshkumar-0606&label=PROFILE+VIEWS&color=8A2BE2&labelColor=2E0854&style=for-the-badge" alt="Profile Views"/>
