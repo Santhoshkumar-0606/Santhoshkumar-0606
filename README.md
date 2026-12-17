@@ -1,53 +1,137 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Santhosh Kumar R</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+\<h1 align="center">Hey there! 👋 I'm Santhosh Kumar R\</h1>
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=santhoshkumar-0606"><img src="https://www.gitskins.com/api/section/stats?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="santhoshkumar-0606's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=santhoshkumar-0606&theme=nightowl&hide_border=true&cache_seconds=86400" alt="santhoshkumar-0606's GitHub Streak"  />
-</p>
+\<h3 align="center">💻 Python Developer | Java Programmer | Full Stack Development Enthusiast\</h3>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="Santhosh Kumar R's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="santhoshkumar-0606's Activity Graph" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Python+Developer+%F0%9F%90%8D;Java+Programmer+%E2%98%95;Full+Stack+Development+Enthusiast+%F0%9F%9A%80;Building+Projects+and+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=700\&lines=Python+Developer+%F0%9F%90%8D;Java+Programmer+%E2%98%95;Full+Stack+Development+Enthusiast+%F0%9F%9A%80;Building+Projects+and+Learning+Every+Day)!" alt="Typing SVG" />
+\</p>
 
-## 🛠️ Languages & Tools
+\<p align="center">
+&#x20; \<img src="[https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif](https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif)" width="100%" alt="Coding Banner"/>
+\</p>
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=santhoshkumar-0606&label=Profile%20Views&color=00F7FF&style=for-the-badge](https://komarev.com/ghpvc/?username=santhoshkumar-0606\&label=Profile%20Views\&color=00F7FF\&style=for-the-badge)" alt="Profile Views"/>
+&#x20; \<img src="[https://img.shields.io/github/followers/santhoshkumar-0606?label=Followers&style=for-the-badge&color=8A2BE2](https://img.shields.io/github/followers/santhoshkumar-0606?label=Followers\&style=for-the-badge\&color=8A2BE2)" alt="Followers"/>
+\</p>
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+---
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+## 👨‍💻 About Me
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+- 🎓 Passionate Computer Science Student.
+- 💻 Interested in Python, Java and Full Stack Development.
+- 🐍 Currently developing Python projects and improving my programming skills.
+- 🚀 Working on internship projects with **Elevate Labs**.
+- 🌐 Exploring Web Development and Backend Technologies.
+- 🧠 Practicing Data Structures and Algorithms.
+- 🎯 Focused on building real-world projects and becoming a skilled software developer.
+- ⚡ Always curious to learn, build and explore new technologies.
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+---
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+## 🛠️ Tech Stack & Tools
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Santhosh%20Kumar%20R" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+### 💻 Programming Languages
 
-<div align="center">
-  <!---->
-</div>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js](https://skillicons.dev/icons?i=python,java,js)" />
+\</p>
 
-<p align="center"><sub>Santhosh Kumar R</sub></p>
+### 🌐 Frontend Development
 
-<p align="center"><sub>Santhosh Kumar R · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=santhoshkumar-0606">GitSkins</a></sub></p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap,tailwind)" />
+\</p>
+
+### ⚙️ Backend Development
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,flask](https://skillicons.dev/icons?i=nodejs,express,flask)" />
+\</p>
+
+### 🗄️ Database
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite)" />
+\</p>
+
+### ☁️ DevOps & Cloud
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins](https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins)" />
+\</p>
+
+### 🔧 Development Tools
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,linux](https://skillicons.dev/icons?i=git,github,vscode,postman,linux)" />
+\</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project                                                                                           | Description                                               | Technology    |
+| ------------------------------------------------------------------------------------------------- | --------------------------------------------------------- | ------------- |
+| 🧮 [Calculator CLI App](https://github.com/Santhoshkumar-0606/Calculator-CLI-App)                 | Command-line calculator supporting arithmetic operations. | Python        |
+| 📝 [To-Do List Application](https://github.com/Santhoshkumar-0606/Todo-List-Application)          | Application for managing daily tasks.                     | Python        |
+| 📰 [News Headlines Scraper](https://github.com/Santhoshkumar-0606/Web-Scraper-for-News-Headlines) | Extracts news headlines from websites.                    | Python        |
+| 🔗 Flask REST API                                                                                 | REST API development project.                             | Python, Flask |
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=santhoshkumar-0606&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=santhoshkumar-0606\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats"/>
+&#x20; \<img width="49%" src="[https://streak-stats.demolab.com?user=santhoshkumar-0606&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=santhoshkumar-0606\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=santhoshkumar-0606&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=santhoshkumar-0606\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
+\</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=santhoshkumar-0606&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6](https://github-profile-trophy.vercel.app/?username=santhoshkumar-0606\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&column=6)" alt="GitHub Trophies"/>
+\</p>
+
+---
+
+## 🐍 Contribution Snake
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/santhoshkumar-0606/santhoshkumar-0606/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/santhoshkumar-0606/santhoshkumar-0606/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake Animation"/>
+\</p>
+
+---
+
+## 💻 LeetCode Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://leetcard.jacoblin.cool/santhoshkumar-0606?theme=dark&font=Fira%20Code&ext=contest](https://leetcard.jacoblin.cool/santhoshkumar-0606?theme=dark\&font=Fira%20Code\&ext=contest)" alt="LeetCode Stats"/>
+\</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">   \<a href="[https://github.com/Santhoshkumar-0606](https://github.com/Santhoshkumar-0606)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:YOUR-EMAIL\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>   \</a> \</p>
+
+---
+
+\<h3 align="center">⚡ "Code. Learn. Build. Repeat." ⚡\</h3>
+
+\<p align="center">
+&#x20; \<b>Thanks for visiting my profile!\</b>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%" alt="Footer"/>
+\</p>
