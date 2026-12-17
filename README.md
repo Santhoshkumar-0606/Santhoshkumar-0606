@@ -13,6 +13,9 @@
 
 
 ## 💻 About Me
+
+<img align="right" width="370" height="275" src="https://cdn.dribbble.com/users/2131993/screenshots/4948736/thoughtworks-gif_dribbble.gif" alt="coding gif" />
+
 <h3>
   👨‍💻 Aspiring Software Developer
 </h3>
