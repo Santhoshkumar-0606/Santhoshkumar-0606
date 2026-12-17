@@ -116,15 +116,17 @@
   <img src="https://www.gitskins.com/api/section/stack?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="Top Languages" />
 </p> -->
 
-### 🐍 Contribution Graph
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Santhoshkumar-0606/Santhoshkumar-0606/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Santhoshkumar-0606/Santhoshkumar-0606/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Santhoshkumar-0606/Santhoshkumar-0606/output/github-contribution-grid-snake-dark.svg" width="100%">
-  </picture>
-</div>
+<!-- CONTRIBUTION SNAKE -->
+<h2 align="center">🐍 Contribution Graph</h2>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Santhoshkumar-0606/Santhoshkumar-0606/output/github-contribution-grid-snake-dark.svg"
+    alt="Santhosh Kumar's Purple Contribution Snake"
+    width="100%"
+  />
+</p>
 
 
 
