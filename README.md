@@ -116,30 +116,6 @@
   <img src="https://www.gitskins.com/api/section/stack?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="Top Languages" />
 </p> -->
 
-## 💻 Programming Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js&theme=dark" />
-</p>
-
-## 🌐 Frontend Development
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap,tailwind&theme=dark" />
-</p>
-
-## ⚙️ Backend Development
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark" />
-</p>
-
-## 🗄️ Database
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis&theme=dark" />
-</p>
-
-## 🔧 Tools & Platforms
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker&theme=dark" />
-</p>
 ### 🐍 Contribution Graph
 <div align="center">
   <picture>
