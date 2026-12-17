@@ -42,11 +42,27 @@
 </p>
 
 
-## 🔗 Let's Connect
+## 🔗**Let's Connect**
 
-\<p align="center">   \<a href="[https://github.com/Santhoshkumar-0606](https://github.com/Santhoshkumar-0606)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" height="38"/>   \</a>   \&nbsp;   \<a href="[https://www.linkedin.com/in/santhoshkumar-sanxysanxy](https://www.linkedin.com/in/santhoshkumar-sanxysanxy)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" height="38"/>   \</a>   \&nbsp;   \<a href="mailto\:santhoshkumar662006\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" height="38"/>   \</a>   \&nbsp;   \<a href="">     \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=devdotto&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=devdotto\&logoColor=white)" height="38"/>   \</a> \</p>
+<p align="center"> 
+<a href="https://github.com/Santhoshkumar-0606">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="38"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/santhoshkumar-sanxysanxy">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="38"/>
+</a>
+&nbsp;
+<a href="mailto:santhoshkumar662006@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="38"/>
+</a>
+&nbsp;
+<a href="">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=devdotto&logoColor=white" height="38"/>
+</a>
+</p>
 
-\<br/>
+<br/>
 
 
 ## 📊 GitHub Stats & Trophies
