@@ -78,9 +78,22 @@
   <img src="https://streak-stats.demolab.com/?user=santhoshkumar-0606&theme=nightowl&hide_border=true&cache_seconds=86400" alt="santhoshkumar-0606's GitHub Streak"  />
 </p>
 
+
+
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="Top Languages" />
 </p> -->
+
+### 🐍 Contribution Graph
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codeXsidd/codeXsidd/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codeXsidd/codeXsidd/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/codeXsidd/codeXsidd/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
+</div>
+
+
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="Santhosh Kumar R's GitHub Trophies" />
 </p>
