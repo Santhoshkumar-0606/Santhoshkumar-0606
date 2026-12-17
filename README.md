@@ -78,7 +78,7 @@
   <img src="https://streak-stats.demolab.com/?user=santhoshkumar-0606&theme=nightowl&hide_border=true&cache_seconds=86400" alt="santhoshkumar-0606's GitHub Streak"  />
 </p>
 
-<!-- <p align="center">
+<p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="Top Languages" />
 </p> -->
 <p align="center">
