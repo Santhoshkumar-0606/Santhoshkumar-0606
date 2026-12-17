@@ -2,7 +2,9 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<center> ![PROFILE VIEWS](https://komarev.com/ghpvc/?username=Santhoshkumar-0606&label=PROFILE+VIEWS&color=000000&labelColor=1E1E1E&style=for-the-badge)</center>
+<center>
+![PROFILE VIEWS](https://komarev.com/ghpvc/?username=Santhoshkumar-0606&label=PROFILE+VIEWS&color=000000&labelColor=1E1E1E&style=for-the-badge)
+</center>
 
 
 ## 💻 About Me
