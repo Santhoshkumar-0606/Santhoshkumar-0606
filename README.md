@@ -66,6 +66,13 @@
 
 
 ## 📊 GitHub Stats & Trophies
+<div align="center">
+
+<img src="https://img.shields.io/github/followers/Santhoshkumar-0606?style=for-the-badge&label=Followers&color=8A2BE2" height="32" />
+&nbsp;
+<img src="https://img.shields.io/github/stars/Santhoshkumar-0606?style=for-the-badge&label=Stars&color=9370DB" height="32"/>
+
+</div>
 <p align="center">
   <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=santhoshkumar-0606"><img src="https://www.gitskins.com/api/section/stats?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="santhoshkumar-0606's GitHub Stats" width="49%" /></a> -->
   <img src="https://streak-stats.demolab.com/?user=santhoshkumar-0606&theme=nightowl&hide_border=true&cache_seconds=86400" alt="santhoshkumar-0606's GitHub Streak"  />
