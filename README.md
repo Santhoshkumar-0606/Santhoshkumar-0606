@@ -13,8 +13,6 @@
 
 
 ## 💻 About Me
-
- <em><em>
 <h3>
   👨‍💻 Aspiring Software Developer
 </h3>
@@ -29,15 +27,16 @@
 
 
 
-🚀 **What I'm Working On:**
-- 🐍 Developing Python Projects
-- ⚙️ Exploring Backend Development
-- 🧠 Strengthening Data Structures & Algorithms
-- 🌱 Learning New Technologies
+### 🚀 What I'm Working On
 
-⚡*Code with purpose. Build with passion. Grow every day.*
+- 🐍 **Python Development** – Building practical projects
+- ⚙️ **Backend Development** – Exploring APIs and server-side technologies
+- 🧠 **Data Structures & Algorithms** – Improving problem-solving skills
+- 🌱 **Continuous Learning** – Exploring new tools and technologies
 
-</em></em>
+<p align="center">
+  <em>⚡ Code with purpose. Build with passion. Grow every day.</em>
+</p>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
