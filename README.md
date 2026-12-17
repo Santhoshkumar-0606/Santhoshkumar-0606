@@ -3,7 +3,16 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+-  <em><em>👨‍💻 **Aspiring Software Developer**  
+🎓 B.Tech IT | St. Joseph's Institute of Technology, Chennai
+
+🚀 **What I'm Working On:**
+- 🐍 Developing Python Projects
+- ⚙️ Exploring Backend Development
+- 🧠 Strengthening Data Structures & Algorithms
+- 🌱 Learning New Technologies
+
+⚡ *Code with purpose. Build with passion. Grow every day.*</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
