@@ -5,11 +5,10 @@
 ## 💻 About Me
 
  <em><em>
- <br>
+ 
 👨‍💻**Aspiring Software Developer**  
-🎓 &nbsp;**Pre-Final Year B.Tech IT Student**
-<br/>
-🏫 St. Joseph's Institute of Technology, Chennai
+🎓**Pre-Final Year B.Tech IT Student**
+🏫**St. Joseph's Institute of Technology, Chennai**
 
 🚀 **What I'm Working On:**
 - 🐍 Developing Python Projects
