@@ -74,11 +74,20 @@
 
 </div>
 <p align="center">
-   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=santhoshkumar-0606"><img src="https://www.gitskins.com/api/section/stats?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="santhoshkumar-0606's GitHub Stats" width="49%" /></a> -->
+   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=santhoshkumar-0606"><img src="https://www.gitskins.com/api/section/stats?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="santhoshkumar-0606's GitHub Stats" width="49%" /></a> 
   <img src="https://streak-stats.demolab.com/?user=santhoshkumar-0606&theme=nightowl&hide_border=true&cache_seconds=86400" alt="santhoshkumar-0606's GitHub Streak"  />
 </p>
 
-
+<table align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=Santhoshkumar-0606&show_icons=true&theme=radical&hide_border=true&border_radius=10" height="195" />
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Santhoshkumar-0606&theme=github_dark" height="195" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="Top Languages" />
@@ -93,10 +102,6 @@
   </picture>
 </div>
 
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="Santhosh Kumar R's GitHub Trophies" />
-</p>
 
 
 ## 🛠️ Languages & Tools
