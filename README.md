@@ -75,10 +75,11 @@
 </div>
 
 
+
 <table align="center">
   <tr>
     <td width="50%" align="center">
-      <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=santhoshkumar-0606">
+      <a href="https://www.gitskins.com/github-profile-readme-generator">
         <img
           src="https://www.gitskins.com/api/section/stats?username=santhoshkumar-0606&theme=github-dark&mode=dark"
           width="450"
@@ -89,7 +90,7 @@
     </td>
     <td width="50%" align="center">
       <img
-        src="https://streak-stats.demolab.com/?user=santhoshkumar-0606&theme=nightowl&hide_border=true&cache_seconds=86400"
+        src="https://streak-stats.demolab.com/?user=santhoshkumar-0606&theme=dark&background=0D1117&ring=FF3333&fire=FF3333&currStreakLabel=FF3333&sideLabels=FF6666&dates=AAAAAA&hide_border=true"
         width="450"
         height="170"
         alt="GitHub Streak"
@@ -97,6 +98,7 @@
     </td>
   </tr>
 </table>
+
 
 
 <table align="center">
