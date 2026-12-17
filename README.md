@@ -2,6 +2,8 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=BA55D3&center=true&vCenter=true&width=900&lines=Welcome+To+My+Digital+World;Exploring+The+World+Of+Technology;Building+Creative+Solutions;Always+Learning+Something+New" />
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Santhoshkumar-0606&label=PROFILE+VIEWS&color=8A2BE2&labelColor=2E0854&style=for-the-badge" alt="Profile Views"/>
 </p>
