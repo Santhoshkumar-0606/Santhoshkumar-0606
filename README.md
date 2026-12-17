@@ -97,9 +97,7 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="Santhosh Kumar R's GitHub Trophies" />
 </p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="santhoshkumar-0606's Activity Graph" />
-</p>
+
 
 ## 🛠️ Languages & Tools
 
