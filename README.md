@@ -4,7 +4,7 @@
 
 ## 📌 About Me
 -  <em><em>👨‍💻 **Aspiring Software Developer**  
-🎓 B.Tech IT | St. Joseph's Institute of Technology, Chennai
+ 🎓 B.Tech IT | St. Joseph's Institute of Technology, Chennai
 
 🚀 **What I'm Working On:**
 - 🐍 Developing Python Projects
