@@ -114,7 +114,7 @@
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=santhoshkumar-0606&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
+</p> 
 
 
 <!-- CONTRIBUTION SNAKE -->
@@ -154,7 +154,7 @@
 <p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Santhosh%20Kumar%20R" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <div align="center">
-  <!---->
+  
 </div>
 
 <p align="center"><sub>Santhosh Kumar R</sub></p>
